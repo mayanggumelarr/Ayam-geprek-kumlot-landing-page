@@ -350,12 +350,44 @@ nav h1 {
 footer {
     background-color: #ff6600;
     color: white;
-    min-height: 30vh;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
+    min-height: 50vh;
+    gap: 24px;
 }
 
-footer p {
-    margin-bottom: 20px;
+.footer-main {
+    justify-content: space-around;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: row;
+}
+
+.footer-identity {
+    flex: 2;
+}
+
+.footer-identity img {
+    margin-bottom: 10px;
+}
+
+.footer-jelajah {
+    flex: 1;
+}
+
+.footer-jelajah p {
+    padding-bottom: 10px;
+}
+
+.footer-jelajah p a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-legal {
+    flex: 1.5;
+}
+
+.footer-legal p {
+    padding-bottom: 10px;
 }
