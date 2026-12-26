@@ -165,6 +165,11 @@
     padding-bottom: 20px;
   }
 
+  #menu .my-menu article:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
   #menu .my-menu article img {
     width: 100%;
     height: auto;
@@ -222,6 +227,11 @@
     font-size: 0.95rem;
     margin: 12px 0 0;
   } 
+
+  #services .services article:hover {
+    transform: none;
+    box-shadow: none;
+  }
 
   /* Contact */
   #contact {
