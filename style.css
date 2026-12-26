@@ -384,6 +384,12 @@ footer {
     text-decoration: none;
 }
 
+.footer-jelajah p a:hover {
+    color: #3b1a06;
+    text-decoration: dashed;
+    font-weight: 700;
+}
+
 .footer-legal {
     flex: 1.5;
 }

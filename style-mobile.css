@@ -281,12 +281,38 @@
   }
 
   /* FOOTER */
-  footer {
-    align-items: center;
-    font-size: smaller;
-  }
+    footer {
+        min-height: auto;
+    }
 
-  footer p {
-    margin-bottom: none;
-  }
+    .footer-main {
+        flex-direction: column;
+        gap: 28px;
+        padding: 36px 24px;
+        text-align: center;
+    }
+
+    .footer-identity,
+    .footer-jelajah,
+    .footer-legal {
+        flex: none;
+    }
+
+    .footer-jelajah p {
+        padding-bottom: 4px;
+    }
+
+    .footer-jelajah {
+        border-top: 1px solid rgba(255, 255, 255, 0.4);
+        padding-top: 20px;
+    }
+    .footer-jelajah p a {
+        display: inline-block;
+        padding: 6px 16px;
+    }
+
+    .footer-legal {
+        border-top: 1px solid rgba(255, 255, 255, 0.4);
+        padding-top: 20px;
+    }
 }
